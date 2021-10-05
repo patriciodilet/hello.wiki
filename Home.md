@@ -12,5 +12,5 @@ what is currentl happend in my file
 push files to repository
 git push
 
-
-
+add all files in 1 commit
+git commit -am "my message"
