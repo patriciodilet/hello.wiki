@@ -14,3 +14,6 @@ git push
 
 add all files in 1 commit
 git commit -am "my message"
+
+git pull
+download changes to my local repository
