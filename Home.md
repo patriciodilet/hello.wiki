@@ -17,3 +17,20 @@ git commit -am "my message"
 
 git pull
 download changes to my local repository
+
+git log
+shows a bunch of info about commit 
+
+git reset is for come back to a before change
+git reset --hard <commit hash> to return to a particular commit
+git reset --hard origin slash branch
+
+branches
+
+shows all branch
+git branch 
+
+fork is to copy a repo
+
+git checkout -b style
+
